@@ -1,0 +1,33 @@
+"Fall In" Trigger
+"Go For Cover" Trigger
+"Plucky" Resumes Chicken Form
+"Plucky" Resumes Human Form
+"Well Fed"
+(DND) Belnistrasz Idol Shutdown Visual
++09 Fishing
++1% Shield Block Value
++10 All Stats
++1000 Fishing
++13 Fishing
++14 Fishing
++2 Fishing
++2 Herbalism
++2 Mining
++2% Mana
++20% Hit Chance
++3 Fishing
++4 All Stats
++5 Fishing
++5 Herbalism
++5 Mining
++5 Skinning
++7 Fishing
++9 Fishing
+.Kite - Lightning Strike Player
+01001000
+1% Spell Reflect
+1% Threat Aura
+10% Durability Loss
+100 yd Leash
+100% Block
+1000001
